@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aksoy Döviz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h3>AKSOY DÖVİZ</h3>
+
+    <div class="dis">
+        <div class="container">
+            <h1>💱 Para Birimi Dönüştürücü</h1>
+
+            <div class="converter">
+                <input type="number" id="amount" placeholder="Miktar girin" />
+
+                <div class="select-group">
+                    <select id="fromCurrency">
+                        <option value="USD">USD</option>
+                        <option value="EUR">EUR</option>
+                        <option value="TRY" selected>TRY</option>
+                    </select>
+
+                    <span>➡️</span>
+
+                    <select id="toCurrency">
+                        <option value="USD">USD</option>
+                        <option value="EUR" selected>EUR</option>
+                        <option value="TRY">TRY</option>
+                    </select>
+                </div>
+
+                <button id="convertBtn">Dönüştür</button>
+
+                <div id="result"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
